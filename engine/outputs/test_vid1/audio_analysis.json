@@ -1,0 +1,189 @@
+{
+    "video": "test_vid1.mp4",
+    "audio_metadata": {
+        "codec": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "duration_seconds": 10.005
+    },
+    "analysis": {
+        "duration_seconds": 10.005,
+        "overall_rms": 0.069344,
+        "overall_rms_dbfs": -23.18,
+        "sample_peak_dbfs": -4.46,
+        "silence_threshold_dbfs": -45.0,
+        "window_seconds": 0.5,
+        "timeline": [
+            {
+                "start_seconds": 0.0,
+                "end_seconds": 0.5,
+                "rms": 0.105231,
+                "rms_dbfs": -19.56,
+                "sample_peak_dbfs": -8.06,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 0.5,
+                "end_seconds": 1.0,
+                "rms": 0.031414,
+                "rms_dbfs": -30.06,
+                "sample_peak_dbfs": -19.92,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 1.0,
+                "end_seconds": 1.5,
+                "rms": 0.016437,
+                "rms_dbfs": -35.68,
+                "sample_peak_dbfs": -11.35,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 1.5,
+                "end_seconds": 2.0,
+                "rms": 0.018924,
+                "rms_dbfs": -34.46,
+                "sample_peak_dbfs": -11.05,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 2.0,
+                "end_seconds": 2.5,
+                "rms": 0.01562,
+                "rms_dbfs": -36.13,
+                "sample_peak_dbfs": -19.68,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 2.5,
+                "end_seconds": 3.0,
+                "rms": 0.024979,
+                "rms_dbfs": -32.05,
+                "sample_peak_dbfs": -11.71,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 3.0,
+                "end_seconds": 3.5,
+                "rms": 0.041406,
+                "rms_dbfs": -27.66,
+                "sample_peak_dbfs": -7.54,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 3.5,
+                "end_seconds": 4.0,
+                "rms": 0.095497,
+                "rms_dbfs": -20.4,
+                "sample_peak_dbfs": -5.83,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 4.0,
+                "end_seconds": 4.5,
+                "rms": 0.030357,
+                "rms_dbfs": -30.35,
+                "sample_peak_dbfs": -10.77,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 4.5,
+                "end_seconds": 5.0,
+                "rms": 0.077337,
+                "rms_dbfs": -22.23,
+                "sample_peak_dbfs": -9.32,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 5.0,
+                "end_seconds": 5.5,
+                "rms": 0.059818,
+                "rms_dbfs": -24.46,
+                "sample_peak_dbfs": -10.38,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 5.5,
+                "end_seconds": 6.0,
+                "rms": 0.035394,
+                "rms_dbfs": -29.02,
+                "sample_peak_dbfs": -14.69,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 6.0,
+                "end_seconds": 6.5,
+                "rms": 0.037215,
+                "rms_dbfs": -28.59,
+                "sample_peak_dbfs": -8.92,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 6.5,
+                "end_seconds": 7.0,
+                "rms": 0.028461,
+                "rms_dbfs": -30.92,
+                "sample_peak_dbfs": -16.08,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 7.0,
+                "end_seconds": 7.5,
+                "rms": 0.04236,
+                "rms_dbfs": -27.46,
+                "sample_peak_dbfs": -12.73,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 7.5,
+                "end_seconds": 8.0,
+                "rms": 0.192027,
+                "rms_dbfs": -14.33,
+                "sample_peak_dbfs": -4.46,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 8.0,
+                "end_seconds": 8.5,
+                "rms": 0.099367,
+                "rms_dbfs": -20.06,
+                "sample_peak_dbfs": -6.33,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 8.5,
+                "end_seconds": 9.0,
+                "rms": 0.089785,
+                "rms_dbfs": -20.94,
+                "sample_peak_dbfs": -7.62,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 9.0,
+                "end_seconds": 9.5,
+                "rms": 0.021455,
+                "rms_dbfs": -33.37,
+                "sample_peak_dbfs": -11.6,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 9.5,
+                "end_seconds": 10.0,
+                "rms": 0.028915,
+                "rms_dbfs": -30.78,
+                "sample_peak_dbfs": -9.82,
+                "is_silent": false
+            },
+            {
+                "start_seconds": 10.0,
+                "end_seconds": 10.005,
+                "rms": 0.00019,
+                "rms_dbfs": -74.44,
+                "sample_peak_dbfs": -62.7,
+                "is_silent": true
+            }
+        ],
+        "silence_segments": []
+    }
+}

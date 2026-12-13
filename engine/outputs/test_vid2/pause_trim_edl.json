@@ -1,0 +1,38 @@
+{
+  "source": "C:\\Users\\USER\\Desktop\\AI video editor\\engine\\samples\\test_vid2.mp4",
+  "output": "C:\\Users\\USER\\Desktop\\AI video editor\\engine\\outputs\\test_vid2\\pause_trim_preview.mp4",
+  "method": "RMS-based candidate pause trimming",
+  "automatic_cuts": [
+    [
+      24.75,
+      26.75
+    ],
+    [
+      27.75,
+      28.25
+    ]
+  ],
+  "minimum_pause_seconds": 1.0,
+  "padding_seconds": 0.25,
+  "original_duration_seconds": 136.3,
+  "estimated_removed_seconds": 2.5,
+  "estimated_output_duration_seconds": 133.8,
+  "segments": [
+    {
+      "source_start": 0.0,
+      "source_end": 24.75,
+      "action": "retain"
+    },
+    {
+      "source_start": 26.75,
+      "source_end": 27.75,
+      "action": "retain"
+    },
+    {
+      "source_start": 28.25,
+      "source_end": 136.3,
+      "action": "retain"
+    }
+  ],
+  "requires_human_review": true
+}

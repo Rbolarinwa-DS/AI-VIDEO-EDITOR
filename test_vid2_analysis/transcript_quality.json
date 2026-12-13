@@ -1,0 +1,2974 @@
+{
+  "video": "test_vid2.mp4",
+  "analysis": {
+    "source_model": "base",
+    "source_language": "en",
+    "source_word_count": 341,
+    "overall_quality": "questionable",
+    "word_confidence": {
+      "total_words": 341,
+      "average_probability": 0.4648,
+      "low_confidence_count": 150,
+      "medium_confidence_count": 62,
+      "high_confidence_count": 129,
+      "low_confidence_words": [
+        {
+          "text": "I",
+          "start_seconds": 0.0,
+          "end_seconds": 0.4,
+          "probability": 0.1415,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it's",
+          "start_seconds": 0.74,
+          "end_seconds": 1.04,
+          "probability": 0.23,
+          "confidence_level": "low"
+        },
+        {
+          "text": "your",
+          "start_seconds": 1.04,
+          "end_seconds": 1.62,
+          "probability": 0.0048,
+          "confidence_level": "low"
+        },
+        {
+          "text": "dad.",
+          "start_seconds": 1.62,
+          "end_seconds": 2.44,
+          "probability": 0.0464,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 3.6,
+          "end_seconds": 3.96,
+          "probability": 0.1072,
+          "confidence_level": "low"
+        },
+        {
+          "text": "did",
+          "start_seconds": 3.96,
+          "end_seconds": 3.96,
+          "probability": 0.0207,
+          "confidence_level": "low"
+        },
+        {
+          "text": "me",
+          "start_seconds": 3.96,
+          "end_seconds": 4.06,
+          "probability": 0.0383,
+          "confidence_level": "low"
+        },
+        {
+          "text": "a",
+          "start_seconds": 4.24,
+          "end_seconds": 4.38,
+          "probability": 0.3282,
+          "confidence_level": "low"
+        },
+        {
+          "text": "let",
+          "start_seconds": 5.06,
+          "end_seconds": 5.5,
+          "probability": 0.0144,
+          "confidence_level": "low"
+        },
+        {
+          "text": "galaxy.",
+          "start_seconds": 5.8,
+          "end_seconds": 6.08,
+          "probability": 0.0431,
+          "confidence_level": "low"
+        },
+        {
+          "text": "These",
+          "start_seconds": 6.08,
+          "end_seconds": 6.38,
+          "probability": 0.1456,
+          "confidence_level": "low"
+        },
+        {
+          "text": "on",
+          "start_seconds": 7.0,
+          "end_seconds": 7.0,
+          "probability": 0.157,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Let",
+          "start_seconds": 8.76,
+          "end_seconds": 8.76,
+          "probability": 0.1843,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it.",
+          "start_seconds": 9.04,
+          "end_seconds": 9.2,
+          "probability": 0.3177,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Let",
+          "start_seconds": 9.32,
+          "end_seconds": 9.34,
+          "probability": 0.0517,
+          "confidence_level": "low"
+        },
+        {
+          "text": "wait.",
+          "start_seconds": 10.26,
+          "end_seconds": 10.34,
+          "probability": 0.3363,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Let",
+          "start_seconds": 11.04,
+          "end_seconds": 11.32,
+          "probability": 0.2902,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it,",
+          "start_seconds": 11.66,
+          "end_seconds": 11.78,
+          "probability": 0.1968,
+          "confidence_level": "low"
+        },
+        {
+          "text": "guys.",
+          "start_seconds": 11.82,
+          "end_seconds": 11.96,
+          "probability": 0.2169,
+          "confidence_level": "low"
+        },
+        {
+          "text": "I'll",
+          "start_seconds": 12.88,
+          "end_seconds": 13.14,
+          "probability": 0.0617,
+          "confidence_level": "low"
+        },
+        {
+          "text": "just",
+          "start_seconds": 13.14,
+          "end_seconds": 13.18,
+          "probability": 0.0959,
+          "confidence_level": "low"
+        },
+        {
+          "text": "try",
+          "start_seconds": 13.18,
+          "end_seconds": 13.54,
+          "probability": 0.0159,
+          "confidence_level": "low"
+        },
+        {
+          "text": "this",
+          "start_seconds": 13.54,
+          "end_seconds": 14.8,
+          "probability": 0.1949,
+          "confidence_level": "low"
+        },
+        {
+          "text": "I'll",
+          "start_seconds": 15.8,
+          "end_seconds": 15.92,
+          "probability": 0.1991,
+          "confidence_level": "low"
+        },
+        {
+          "text": "show",
+          "start_seconds": 15.92,
+          "end_seconds": 16.22,
+          "probability": 0.0102,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Oh,",
+          "start_seconds": 16.3,
+          "end_seconds": 16.3,
+          "probability": 0.3128,
+          "confidence_level": "low"
+        },
+        {
+          "text": "you",
+          "start_seconds": 16.3,
+          "end_seconds": 16.3,
+          "probability": 0.0217,
+          "confidence_level": "low"
+        },
+        {
+          "text": "do",
+          "start_seconds": 16.3,
+          "end_seconds": 16.3,
+          "probability": 0.0052,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it",
+          "start_seconds": 16.3,
+          "end_seconds": 16.3,
+          "probability": 0.1208,
+          "confidence_level": "low"
+        },
+        {
+          "text": "eyes.",
+          "start_seconds": 16.7,
+          "end_seconds": 16.88,
+          "probability": 0.0177,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Hey.",
+          "start_seconds": 17.12,
+          "end_seconds": 17.22,
+          "probability": 0.0261,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Hey.",
+          "start_seconds": 18.72,
+          "end_seconds": 19.08,
+          "probability": 0.0997,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Hey,",
+          "start_seconds": 19.28,
+          "end_seconds": 19.28,
+          "probability": 0.1167,
+          "confidence_level": "low"
+        },
+        {
+          "text": "you",
+          "start_seconds": 19.3,
+          "end_seconds": 19.3,
+          "probability": 0.1962,
+          "confidence_level": "low"
+        },
+        {
+          "text": "little",
+          "start_seconds": 19.3,
+          "end_seconds": 19.98,
+          "probability": 0.0897,
+          "confidence_level": "low"
+        },
+        {
+          "text": "you're",
+          "start_seconds": 33.3,
+          "end_seconds": 33.52,
+          "probability": 0.1798,
+          "confidence_level": "low"
+        },
+        {
+          "text": "not",
+          "start_seconds": 33.52,
+          "end_seconds": 33.52,
+          "probability": 0.3249,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it.",
+          "start_seconds": 34.16,
+          "end_seconds": 34.82,
+          "probability": 0.2724,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Yeah.",
+          "start_seconds": 34.82,
+          "end_seconds": 35.08,
+          "probability": 0.2003,
+          "confidence_level": "low"
+        },
+        {
+          "text": "For",
+          "start_seconds": 35.38,
+          "end_seconds": 35.48,
+          "probability": 0.0064,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 36.9,
+          "end_seconds": 37.1,
+          "probability": 0.0665,
+          "confidence_level": "low"
+        },
+        {
+          "text": "knew",
+          "start_seconds": 39.78,
+          "end_seconds": 40.0,
+          "probability": 0.0694,
+          "confidence_level": "low"
+        },
+        {
+          "text": "they",
+          "start_seconds": 40.0,
+          "end_seconds": 40.14,
+          "probability": 0.0882,
+          "confidence_level": "low"
+        },
+        {
+          "text": "your",
+          "start_seconds": 42.28,
+          "end_seconds": 42.58,
+          "probability": 0.0079,
+          "confidence_level": "low"
+        },
+        {
+          "text": "new",
+          "start_seconds": 42.58,
+          "end_seconds": 42.78,
+          "probability": 0.0083,
+          "confidence_level": "low"
+        },
+        {
+          "text": "No,",
+          "start_seconds": 44.43,
+          "end_seconds": 44.81,
+          "probability": 0.2499,
+          "confidence_level": "low"
+        },
+        {
+          "text": "No,",
+          "start_seconds": 46.13,
+          "end_seconds": 46.29,
+          "probability": 0.0828,
+          "confidence_level": "low"
+        },
+        {
+          "text": "you",
+          "start_seconds": 46.29,
+          "end_seconds": 46.33,
+          "probability": 0.0279,
+          "confidence_level": "low"
+        },
+        {
+          "text": "got",
+          "start_seconds": 46.75,
+          "end_seconds": 46.75,
+          "probability": 0.0248,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it.",
+          "start_seconds": 46.75,
+          "end_seconds": 46.81,
+          "probability": 0.1321,
+          "confidence_level": "low"
+        },
+        {
+          "text": "drop",
+          "start_seconds": 47.13,
+          "end_seconds": 47.43,
+          "probability": 0.1841,
+          "confidence_level": "low"
+        },
+        {
+          "text": "the",
+          "start_seconds": 47.43,
+          "end_seconds": 47.57,
+          "probability": 0.3158,
+          "confidence_level": "low"
+        },
+        {
+          "text": "many,",
+          "start_seconds": 47.75,
+          "end_seconds": 47.97,
+          "probability": 0.0541,
+          "confidence_level": "low"
+        },
+        {
+          "text": "four.",
+          "start_seconds": 48.61,
+          "end_seconds": 48.77,
+          "probability": 0.0853,
+          "confidence_level": "low"
+        },
+        {
+          "text": "tell",
+          "start_seconds": 49.07,
+          "end_seconds": 49.23,
+          "probability": 0.1822,
+          "confidence_level": "low"
+        },
+        {
+          "text": "if",
+          "start_seconds": 49.57,
+          "end_seconds": 49.57,
+          "probability": 0.045,
+          "confidence_level": "low"
+        },
+        {
+          "text": "guy.",
+          "start_seconds": 50.71,
+          "end_seconds": 50.97,
+          "probability": 0.2093,
+          "confidence_level": "low"
+        },
+        {
+          "text": "said",
+          "start_seconds": 51.15,
+          "end_seconds": 51.29,
+          "probability": 0.0666,
+          "confidence_level": "low"
+        },
+        {
+          "text": "got",
+          "start_seconds": 51.53,
+          "end_seconds": 51.79,
+          "probability": 0.0824,
+          "confidence_level": "low"
+        },
+        {
+          "text": "your",
+          "start_seconds": 51.79,
+          "end_seconds": 51.95,
+          "probability": 0.2821,
+          "confidence_level": "low"
+        },
+        {
+          "text": "new",
+          "start_seconds": 51.95,
+          "end_seconds": 51.95,
+          "probability": 0.1972,
+          "confidence_level": "low"
+        },
+        {
+          "text": "new",
+          "start_seconds": 53.27,
+          "end_seconds": 53.73,
+          "probability": 0.1875,
+          "confidence_level": "low"
+        },
+        {
+          "text": "got",
+          "start_seconds": 53.85,
+          "end_seconds": 54.15,
+          "probability": 0.2664,
+          "confidence_level": "low"
+        },
+        {
+          "text": "man",
+          "start_seconds": 54.43,
+          "end_seconds": 54.51,
+          "probability": 0.1881,
+          "confidence_level": "low"
+        },
+        {
+          "text": "but",
+          "start_seconds": 55.31,
+          "end_seconds": 55.41,
+          "probability": 0.3326,
+          "confidence_level": "low"
+        },
+        {
+          "text": "were",
+          "start_seconds": 55.51,
+          "end_seconds": 55.59,
+          "probability": 0.1848,
+          "confidence_level": "low"
+        },
+        {
+          "text": "on",
+          "start_seconds": 56.29,
+          "end_seconds": 56.43,
+          "probability": 0.3058,
+          "confidence_level": "low"
+        },
+        {
+          "text": "all.",
+          "start_seconds": 56.43,
+          "end_seconds": 56.63,
+          "probability": 0.0118,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You're",
+          "start_seconds": 58.01,
+          "end_seconds": 58.17,
+          "probability": 0.2736,
+          "confidence_level": "low"
+        },
+        {
+          "text": "messing",
+          "start_seconds": 58.17,
+          "end_seconds": 58.21,
+          "probability": 0.2346,
+          "confidence_level": "low"
+        },
+        {
+          "text": "everything,",
+          "start_seconds": 58.33,
+          "end_seconds": 58.49,
+          "probability": 0.0239,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 59.65,
+          "end_seconds": 59.65,
+          "probability": 0.2034,
+          "confidence_level": "low"
+        },
+        {
+          "text": "was",
+          "start_seconds": 61.23,
+          "end_seconds": 61.47,
+          "probability": 0.1895,
+          "confidence_level": "low"
+        },
+        {
+          "text": "new.",
+          "start_seconds": 61.47,
+          "end_seconds": 61.61,
+          "probability": 0.2069,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Get",
+          "start_seconds": 61.79,
+          "end_seconds": 61.87,
+          "probability": 0.317,
+          "confidence_level": "low"
+        },
+        {
+          "text": "these",
+          "start_seconds": 61.87,
+          "end_seconds": 62.11,
+          "probability": 0.0017,
+          "confidence_level": "low"
+        },
+        {
+          "text": "guys",
+          "start_seconds": 62.11,
+          "end_seconds": 62.11,
+          "probability": 0.3328,
+          "confidence_level": "low"
+        },
+        {
+          "text": "off.",
+          "start_seconds": 62.11,
+          "end_seconds": 62.37,
+          "probability": 0.0994,
+          "confidence_level": "low"
+        },
+        {
+          "text": "What",
+          "start_seconds": 62.53,
+          "end_seconds": 62.91,
+          "probability": 0.015,
+          "confidence_level": "low"
+        },
+        {
+          "text": "was",
+          "start_seconds": 62.91,
+          "end_seconds": 62.91,
+          "probability": 0.1607,
+          "confidence_level": "low"
+        },
+        {
+          "text": "guy.",
+          "start_seconds": 62.91,
+          "end_seconds": 62.91,
+          "probability": 0.0898,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 62.91,
+          "end_seconds": 62.91,
+          "probability": 0.1366,
+          "confidence_level": "low"
+        },
+        {
+          "text": "I",
+          "start_seconds": 62.91,
+          "end_seconds": 62.91,
+          "probability": 0.1465,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Yeah.",
+          "start_seconds": 64.15,
+          "end_seconds": 64.25,
+          "probability": 0.1792,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Yeah.",
+          "start_seconds": 64.55,
+          "end_seconds": 64.93,
+          "probability": 0.071,
+          "confidence_level": "low"
+        },
+        {
+          "text": "I",
+          "start_seconds": 64.93,
+          "end_seconds": 64.93,
+          "probability": 0.0656,
+          "confidence_level": "low"
+        },
+        {
+          "text": "want",
+          "start_seconds": 65.29,
+          "end_seconds": 65.29,
+          "probability": 0.0814,
+          "confidence_level": "low"
+        },
+        {
+          "text": "to.",
+          "start_seconds": 65.29,
+          "end_seconds": 65.71,
+          "probability": 0.2678,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Yeah!",
+          "start_seconds": 66.11,
+          "end_seconds": 66.47,
+          "probability": 0.0675,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 67.13,
+          "end_seconds": 67.49,
+          "probability": 0.2075,
+          "confidence_level": "low"
+        },
+        {
+          "text": "I'm",
+          "start_seconds": 67.87,
+          "end_seconds": 67.89,
+          "probability": 0.1629,
+          "confidence_level": "low"
+        },
+        {
+          "text": "going",
+          "start_seconds": 67.89,
+          "end_seconds": 68.05,
+          "probability": 0.1213,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 68.59,
+          "end_seconds": 68.95,
+          "probability": 0.1858,
+          "confidence_level": "low"
+        },
+        {
+          "text": "should",
+          "start_seconds": 68.95,
+          "end_seconds": 69.37,
+          "probability": 0.115,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it.",
+          "start_seconds": 69.69,
+          "end_seconds": 69.89,
+          "probability": 0.083,
+          "confidence_level": "low"
+        },
+        {
+          "text": "I'll",
+          "start_seconds": 70.25,
+          "end_seconds": 70.29,
+          "probability": 0.1293,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it.",
+          "start_seconds": 70.87,
+          "end_seconds": 70.93,
+          "probability": 0.2626,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 75.49,
+          "end_seconds": 75.57,
+          "probability": 0.3155,
+          "confidence_level": "low"
+        },
+        {
+          "text": "What?",
+          "start_seconds": 76.55,
+          "end_seconds": 76.63,
+          "probability": 0.0843,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Leave",
+          "start_seconds": 76.85,
+          "end_seconds": 76.85,
+          "probability": 0.1907,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 77.03,
+          "end_seconds": 77.11,
+          "probability": 0.3176,
+          "confidence_level": "low"
+        },
+        {
+          "text": "What's",
+          "start_seconds": 78.69,
+          "end_seconds": 78.89,
+          "probability": 0.2358,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Jesus.",
+          "start_seconds": 80.74,
+          "end_seconds": 81.1,
+          "probability": 0.009,
+          "confidence_level": "low"
+        },
+        {
+          "text": "something.",
+          "start_seconds": 82.78,
+          "end_seconds": 83.0,
+          "probability": 0.0601,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Or",
+          "start_seconds": 83.5,
+          "end_seconds": 83.86,
+          "probability": 0.3496,
+          "confidence_level": "low"
+        },
+        {
+          "text": "going",
+          "start_seconds": 84.12,
+          "end_seconds": 84.32,
+          "probability": 0.0396,
+          "confidence_level": "low"
+        },
+        {
+          "text": "go.",
+          "start_seconds": 84.52,
+          "end_seconds": 84.58,
+          "probability": 0.2664,
+          "confidence_level": "low"
+        },
+        {
+          "text": "need",
+          "start_seconds": 84.86,
+          "end_seconds": 84.86,
+          "probability": 0.1244,
+          "confidence_level": "low"
+        },
+        {
+          "text": "to",
+          "start_seconds": 84.86,
+          "end_seconds": 84.96,
+          "probability": 0.2185,
+          "confidence_level": "low"
+        },
+        {
+          "text": "do",
+          "start_seconds": 84.96,
+          "end_seconds": 85.12,
+          "probability": 0.1217,
+          "confidence_level": "low"
+        },
+        {
+          "text": "no",
+          "start_seconds": 85.98,
+          "end_seconds": 86.12,
+          "probability": 0.1771,
+          "confidence_level": "low"
+        },
+        {
+          "text": "needed.",
+          "start_seconds": 86.12,
+          "end_seconds": 86.36,
+          "probability": 0.0973,
+          "confidence_level": "low"
+        },
+        {
+          "text": "So",
+          "start_seconds": 86.52,
+          "end_seconds": 86.62,
+          "probability": 0.2913,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Watch.",
+          "start_seconds": 86.96,
+          "end_seconds": 87.1,
+          "probability": 0.1734,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Catch.",
+          "start_seconds": 88.46,
+          "end_seconds": 88.82,
+          "probability": 0.0311,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Watch.",
+          "start_seconds": 90.16,
+          "end_seconds": 90.38,
+          "probability": 0.2848,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Everybody",
+          "start_seconds": 90.52,
+          "end_seconds": 90.76,
+          "probability": 0.153,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Wait.",
+          "start_seconds": 91.46,
+          "end_seconds": 91.58,
+          "probability": 0.0221,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Look.",
+          "start_seconds": 117.74,
+          "end_seconds": 118.1,
+          "probability": 0.0014,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 119.38,
+          "end_seconds": 119.38,
+          "probability": 0.0093,
+          "confidence_level": "low"
+        },
+        {
+          "text": "guys",
+          "start_seconds": 119.38,
+          "end_seconds": 119.38,
+          "probability": 0.0208,
+          "confidence_level": "low"
+        },
+        {
+          "text": "are",
+          "start_seconds": 119.38,
+          "end_seconds": 120.48,
+          "probability": 0.1109,
+          "confidence_level": "low"
+        },
+        {
+          "text": "going",
+          "start_seconds": 120.48,
+          "end_seconds": 120.6,
+          "probability": 0.0731,
+          "confidence_level": "low"
+        },
+        {
+          "text": "go.",
+          "start_seconds": 120.74,
+          "end_seconds": 120.84,
+          "probability": 0.0183,
+          "confidence_level": "low"
+        },
+        {
+          "text": "They",
+          "start_seconds": 120.84,
+          "end_seconds": 120.84,
+          "probability": 0.0079,
+          "confidence_level": "low"
+        },
+        {
+          "text": "are",
+          "start_seconds": 120.84,
+          "end_seconds": 120.92,
+          "probability": 0.2641,
+          "confidence_level": "low"
+        },
+        {
+          "text": "They",
+          "start_seconds": 120.92,
+          "end_seconds": 120.92,
+          "probability": 0.0591,
+          "confidence_level": "low"
+        },
+        {
+          "text": "They",
+          "start_seconds": 123.66,
+          "end_seconds": 124.02,
+          "probability": 0.1886,
+          "confidence_level": "low"
+        },
+        {
+          "text": "Gotta",
+          "start_seconds": 126.3,
+          "end_seconds": 126.4,
+          "probability": 0.0003,
+          "confidence_level": "low"
+        },
+        {
+          "text": "pull",
+          "start_seconds": 126.4,
+          "end_seconds": 126.4,
+          "probability": 0.0016,
+          "confidence_level": "low"
+        },
+        {
+          "text": "it",
+          "start_seconds": 126.4,
+          "end_seconds": 126.4,
+          "probability": 0.1231,
+          "confidence_level": "low"
+        },
+        {
+          "text": "out.",
+          "start_seconds": 126.4,
+          "end_seconds": 126.4,
+          "probability": 0.3075,
+          "confidence_level": "low"
+        },
+        {
+          "text": "I",
+          "start_seconds": 126.4,
+          "end_seconds": 126.62,
+          "probability": 0.1184,
+          "confidence_level": "low"
+        },
+        {
+          "text": "anything.",
+          "start_seconds": 127.84,
+          "end_seconds": 127.98,
+          "probability": 0.1138,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You're",
+          "start_seconds": 127.98,
+          "end_seconds": 128.2,
+          "probability": 0.1384,
+          "confidence_level": "low"
+        },
+        {
+          "text": "not",
+          "start_seconds": 128.2,
+          "end_seconds": 128.32,
+          "probability": 0.0418,
+          "confidence_level": "low"
+        },
+        {
+          "text": "going",
+          "start_seconds": 128.32,
+          "end_seconds": 128.34,
+          "probability": 0.2646,
+          "confidence_level": "low"
+        },
+        {
+          "text": "get",
+          "start_seconds": 128.34,
+          "end_seconds": 128.34,
+          "probability": 0.2296,
+          "confidence_level": "low"
+        },
+        {
+          "text": "anything",
+          "start_seconds": 128.34,
+          "end_seconds": 128.56,
+          "probability": 0.2439,
+          "confidence_level": "low"
+        },
+        {
+          "text": "them.",
+          "start_seconds": 129.32,
+          "end_seconds": 129.54,
+          "probability": 0.0734,
+          "confidence_level": "low"
+        },
+        {
+          "text": "gonna",
+          "start_seconds": 130.72,
+          "end_seconds": 130.82,
+          "probability": 0.0727,
+          "confidence_level": "low"
+        },
+        {
+          "text": "see",
+          "start_seconds": 130.82,
+          "end_seconds": 130.96,
+          "probability": 0.2379,
+          "confidence_level": "low"
+        },
+        {
+          "text": "music",
+          "start_seconds": 131.02,
+          "end_seconds": 131.2,
+          "probability": 0.3295,
+          "confidence_level": "low"
+        },
+        {
+          "text": "a",
+          "start_seconds": 131.2,
+          "end_seconds": 131.28,
+          "probability": 0.1238,
+          "confidence_level": "low"
+        },
+        {
+          "text": "You",
+          "start_seconds": 133.78,
+          "end_seconds": 134.1,
+          "probability": 0.2287,
+          "confidence_level": "low"
+        },
+        {
+          "text": "remember",
+          "start_seconds": 134.46,
+          "end_seconds": 134.52,
+          "probability": 0.1406,
+          "confidence_level": "low"
+        },
+        {
+          "text": "the",
+          "start_seconds": 134.52,
+          "end_seconds": 134.72,
+          "probability": 0.1753,
+          "confidence_level": "low"
+        },
+        {
+          "text": "What?",
+          "start_seconds": 135.7,
+          "end_seconds": 135.82,
+          "probability": 0.1275,
+          "confidence_level": "low"
+        },
+        {
+          "text": "What",
+          "start_seconds": 135.92,
+          "end_seconds": 136.02,
+          "probability": 0.1244,
+          "confidence_level": "low"
+        },
+        {
+          "text": "you",
+          "start_seconds": 136.02,
+          "end_seconds": 136.14,
+          "probability": 0.2079,
+          "confidence_level": "low"
+        }
+      ],
+      "medium_confidence_words": [
+        {
+          "text": "didn't",
+          "start_seconds": 0.4,
+          "end_seconds": 0.58,
+          "probability": 0.5413,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "see",
+          "start_seconds": 4.64,
+          "end_seconds": 5.06,
+          "probability": 0.5369,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "it",
+          "start_seconds": 5.74,
+          "end_seconds": 5.8,
+          "probability": 0.3887,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "Let",
+          "start_seconds": 7.44,
+          "end_seconds": 7.72,
+          "probability": 0.3821,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "let",
+          "start_seconds": 7.98,
+          "end_seconds": 8.06,
+          "probability": 0.4774,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "a",
+          "start_seconds": 9.58,
+          "end_seconds": 9.64,
+          "probability": 0.5044,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "Let's",
+          "start_seconds": 12.18,
+          "end_seconds": 12.28,
+          "probability": 0.5203,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "for",
+          "start_seconds": 16.3,
+          "end_seconds": 16.52,
+          "probability": 0.5591,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "Oh,",
+          "start_seconds": 32.2,
+          "end_seconds": 32.56,
+          "probability": 0.475,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "think",
+          "start_seconds": 33.2,
+          "end_seconds": 33.3,
+          "probability": 0.4456,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "got",
+          "start_seconds": 33.96,
+          "end_seconds": 34.16,
+          "probability": 0.3762,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "go",
+          "start_seconds": 37.1,
+          "end_seconds": 37.18,
+          "probability": 0.428,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "shut",
+          "start_seconds": 37.18,
+          "end_seconds": 37.42,
+          "probability": 0.5103,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "up.",
+          "start_seconds": 37.42,
+          "end_seconds": 37.7,
+          "probability": 0.3833,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "saw",
+          "start_seconds": 40.14,
+          "end_seconds": 40.4,
+          "probability": 0.5725,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "get",
+          "start_seconds": 42.14,
+          "end_seconds": 42.28,
+          "probability": 0.4151,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "no,",
+          "start_seconds": 44.81,
+          "end_seconds": 45.19,
+          "probability": 0.4408,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "They",
+          "start_seconds": 46.97,
+          "end_seconds": 47.13,
+          "probability": 0.5379,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "the",
+          "start_seconds": 48.35,
+          "end_seconds": 48.49,
+          "probability": 0.5633,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "You",
+          "start_seconds": 49.03,
+          "end_seconds": 49.07,
+          "probability": 0.368,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "know",
+          "start_seconds": 49.99,
+          "end_seconds": 50.13,
+          "probability": 0.5983,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "guy,",
+          "start_seconds": 50.13,
+          "end_seconds": 50.39,
+          "probability": 0.5786,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "know",
+          "start_seconds": 50.57,
+          "end_seconds": 50.63,
+          "probability": 0.3728,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "know",
+          "start_seconds": 52.69,
+          "end_seconds": 52.69,
+          "probability": 0.5891,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "guy.",
+          "start_seconds": 53.73,
+          "end_seconds": 53.73,
+          "probability": 0.508,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "You",
+          "start_seconds": 53.73,
+          "end_seconds": 53.85,
+          "probability": 0.4373,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "new",
+          "start_seconds": 54.43,
+          "end_seconds": 54.43,
+          "probability": 0.5592,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "no",
+          "start_seconds": 54.69,
+          "end_seconds": 54.87,
+          "probability": 0.3618,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "there",
+          "start_seconds": 55.41,
+          "end_seconds": 55.51,
+          "probability": 0.4521,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "don't",
+          "start_seconds": 59.65,
+          "end_seconds": 60.51,
+          "probability": 0.5109,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "know",
+          "start_seconds": 60.51,
+          "end_seconds": 60.71,
+          "probability": 0.3988,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "new",
+          "start_seconds": 62.91,
+          "end_seconds": 62.91,
+          "probability": 0.5149,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "know",
+          "start_seconds": 62.91,
+          "end_seconds": 63.57,
+          "probability": 0.478,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "you.",
+          "start_seconds": 63.77,
+          "end_seconds": 63.89,
+          "probability": 0.49,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "don't",
+          "start_seconds": 64.93,
+          "end_seconds": 65.29,
+          "probability": 0.5671,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "don't",
+          "start_seconds": 67.49,
+          "end_seconds": 67.85,
+          "probability": 0.5514,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "That's",
+          "start_seconds": 70.65,
+          "end_seconds": 70.87,
+          "probability": 0.485,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "see?",
+          "start_seconds": 75.73,
+          "end_seconds": 76.37,
+          "probability": 0.5239,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "me.",
+          "start_seconds": 76.85,
+          "end_seconds": 77.03,
+          "probability": 0.5954,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "know",
+          "start_seconds": 77.11,
+          "end_seconds": 77.15,
+          "probability": 0.5712,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "you",
+          "start_seconds": 77.99,
+          "end_seconds": 78.13,
+          "probability": 0.5737,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "what",
+          "start_seconds": 78.13,
+          "end_seconds": 78.13,
+          "probability": 0.4262,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "need",
+          "start_seconds": 82.3,
+          "end_seconds": 82.5,
+          "probability": 0.5544,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "do",
+          "start_seconds": 82.62,
+          "end_seconds": 82.78,
+          "probability": 0.5162,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "are",
+          "start_seconds": 84.0,
+          "end_seconds": 84.12,
+          "probability": 0.3665,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "I",
+          "start_seconds": 84.72,
+          "end_seconds": 84.86,
+          "probability": 0.4804,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "I",
+          "start_seconds": 85.66,
+          "end_seconds": 85.84,
+          "probability": 0.5936,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "need",
+          "start_seconds": 85.84,
+          "end_seconds": 85.98,
+          "probability": 0.5618,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "Go.",
+          "start_seconds": 92.22,
+          "end_seconds": 92.58,
+          "probability": 0.4455,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "going",
+          "start_seconds": 120.92,
+          "end_seconds": 120.92,
+          "probability": 0.462,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "money.",
+          "start_seconds": 127.1,
+          "end_seconds": 127.4,
+          "probability": 0.5308,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "I",
+          "start_seconds": 127.6,
+          "end_seconds": 127.6,
+          "probability": 0.4312,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "because",
+          "start_seconds": 128.56,
+          "end_seconds": 128.78,
+          "probability": 0.4198,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "you're",
+          "start_seconds": 128.78,
+          "end_seconds": 129.1,
+          "probability": 0.4939,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "dubbing",
+          "start_seconds": 129.1,
+          "end_seconds": 129.32,
+          "probability": 0.5469,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "Now",
+          "start_seconds": 130.28,
+          "end_seconds": 130.6,
+          "probability": 0.3884,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "I'm",
+          "start_seconds": 130.6,
+          "end_seconds": 130.72,
+          "probability": 0.5538,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "that",
+          "start_seconds": 130.96,
+          "end_seconds": 131.02,
+          "probability": 0.4267,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "like",
+          "start_seconds": 131.64,
+          "end_seconds": 131.9,
+          "probability": 0.3885,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "genuinely.",
+          "start_seconds": 131.9,
+          "end_seconds": 132.24,
+          "probability": 0.5323,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "40k.",
+          "start_seconds": 134.72,
+          "end_seconds": 135.28,
+          "probability": 0.5209,
+          "confidence_level": "medium"
+        },
+        {
+          "text": "want?",
+          "start_seconds": 136.14,
+          "end_seconds": 136.18,
+          "probability": 0.3608,
+          "confidence_level": "medium"
+        }
+      ]
+    },
+    "repeated_phrases": [
+      {
+        "phrase": "let me",
+        "word_count": 2,
+        "occurrence_count": 7,
+        "occurrences": [
+          {
+            "start_seconds": 5.06,
+            "end_seconds": 5.54
+          },
+          {
+            "start_seconds": 7.44,
+            "end_seconds": 7.86
+          },
+          {
+            "start_seconds": 7.98,
+            "end_seconds": 8.16
+          },
+          {
+            "start_seconds": 8.76,
+            "end_seconds": 8.86
+          },
+          {
+            "start_seconds": 9.32,
+            "end_seconds": 9.58
+          },
+          {
+            "start_seconds": 11.04,
+            "end_seconds": 11.48
+          },
+          {
+            "start_seconds": 77.69,
+            "end_seconds": 77.87
+          }
+        ]
+      },
+      {
+        "phrase": "going to",
+        "word_count": 2,
+        "occurrence_count": 6,
+        "occurrences": [
+          {
+            "start_seconds": 67.89,
+            "end_seconds": 68.49
+          },
+          {
+            "start_seconds": 84.12,
+            "end_seconds": 84.52
+          },
+          {
+            "start_seconds": 120.48,
+            "end_seconds": 120.74
+          },
+          {
+            "start_seconds": 120.92,
+            "end_seconds": 120.92
+          },
+          {
+            "start_seconds": 121.0,
+            "end_seconds": 122.66
+          },
+          {
+            "start_seconds": 128.32,
+            "end_seconds": 128.34
+          }
+        ]
+      },
+      {
+        "phrase": "me drop",
+        "word_count": 2,
+        "occurrence_count": 5,
+        "occurrences": [
+          {
+            "start_seconds": 3.96,
+            "end_seconds": 4.24
+          },
+          {
+            "start_seconds": 5.5,
+            "end_seconds": 5.74
+          },
+          {
+            "start_seconds": 8.76,
+            "end_seconds": 9.04
+          },
+          {
+            "start_seconds": 9.34,
+            "end_seconds": 9.58
+          },
+          {
+            "start_seconds": 11.32,
+            "end_seconds": 11.66
+          }
+        ]
+      },
+      {
+        "phrase": "drop it",
+        "word_count": 2,
+        "occurrence_count": 5,
+        "occurrences": [
+          {
+            "start_seconds": 5.54,
+            "end_seconds": 5.8
+          },
+          {
+            "start_seconds": 8.86,
+            "end_seconds": 9.2
+          },
+          {
+            "start_seconds": 11.48,
+            "end_seconds": 11.78
+          },
+          {
+            "start_seconds": 69.37,
+            "end_seconds": 69.89
+          },
+          {
+            "start_seconds": 70.29,
+            "end_seconds": 70.39
+          }
+        ]
+      },
+      {
+        "phrase": "you know",
+        "word_count": 2,
+        "occurrence_count": 5,
+        "occurrences": [
+          {
+            "start_seconds": 49.57,
+            "end_seconds": 49.77
+          },
+          {
+            "start_seconds": 50.45,
+            "end_seconds": 50.63
+          },
+          {
+            "start_seconds": 51.95,
+            "end_seconds": 52.69
+          },
+          {
+            "start_seconds": 62.91,
+            "end_seconds": 62.91
+          },
+          {
+            "start_seconds": 77.03,
+            "end_seconds": 77.15
+          }
+        ]
+      },
+      {
+        "phrase": "guy you",
+        "word_count": 2,
+        "occurrence_count": 5,
+        "occurrences": [
+          {
+            "start_seconds": 50.13,
+            "end_seconds": 50.57
+          },
+          {
+            "start_seconds": 50.71,
+            "end_seconds": 51.15
+          },
+          {
+            "start_seconds": 51.95,
+            "end_seconds": 52.69
+          },
+          {
+            "start_seconds": 53.73,
+            "end_seconds": 53.85
+          },
+          {
+            "start_seconds": 62.91,
+            "end_seconds": 62.91
+          }
+        ]
+      },
+      {
+        "phrase": "are going",
+        "word_count": 2,
+        "occurrence_count": 5,
+        "occurrences": [
+          {
+            "start_seconds": 84.0,
+            "end_seconds": 84.32
+          },
+          {
+            "start_seconds": 119.38,
+            "end_seconds": 120.6
+          },
+          {
+            "start_seconds": 120.84,
+            "end_seconds": 120.92
+          },
+          {
+            "start_seconds": 120.92,
+            "end_seconds": 121.22
+          },
+          {
+            "start_seconds": 124.02,
+            "end_seconds": 124.46
+          }
+        ]
+      },
+      {
+        "phrase": "let me drop",
+        "word_count": 3,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 5.06,
+            "end_seconds": 5.74
+          },
+          {
+            "start_seconds": 8.76,
+            "end_seconds": 9.04
+          },
+          {
+            "start_seconds": 9.32,
+            "end_seconds": 9.58
+          },
+          {
+            "start_seconds": 11.04,
+            "end_seconds": 11.66
+          }
+        ]
+      },
+      {
+        "phrase": "they are going",
+        "word_count": 3,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 83.86,
+            "end_seconds": 84.32
+          },
+          {
+            "start_seconds": 120.84,
+            "end_seconds": 120.92
+          },
+          {
+            "start_seconds": 120.92,
+            "end_seconds": 121.22
+          },
+          {
+            "start_seconds": 123.66,
+            "end_seconds": 124.46
+          }
+        ]
+      },
+      {
+        "phrase": "are going to",
+        "word_count": 3,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 84.0,
+            "end_seconds": 84.52
+          },
+          {
+            "start_seconds": 119.38,
+            "end_seconds": 120.74
+          },
+          {
+            "start_seconds": 120.84,
+            "end_seconds": 120.92
+          },
+          {
+            "start_seconds": 120.92,
+            "end_seconds": 122.66
+          }
+        ]
+      },
+      {
+        "phrase": "you got",
+        "word_count": 2,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 33.76,
+            "end_seconds": 34.16
+          },
+          {
+            "start_seconds": 51.29,
+            "end_seconds": 51.79
+          },
+          {
+            "start_seconds": 52.69,
+            "end_seconds": 53.03
+          },
+          {
+            "start_seconds": 53.73,
+            "end_seconds": 54.15
+          }
+        ]
+      },
+      {
+        "phrase": "don't get",
+        "word_count": 2,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 41.84,
+            "end_seconds": 42.28
+          },
+          {
+            "start_seconds": 57.37,
+            "end_seconds": 57.75
+          },
+          {
+            "start_seconds": 126.62,
+            "end_seconds": 126.88
+          },
+          {
+            "start_seconds": 127.6,
+            "end_seconds": 127.84
+          }
+        ]
+      },
+      {
+        "phrase": "your new",
+        "word_count": 2,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 42.28,
+            "end_seconds": 42.78
+          },
+          {
+            "start_seconds": 51.79,
+            "end_seconds": 51.95
+          },
+          {
+            "start_seconds": 53.03,
+            "end_seconds": 53.73
+          },
+          {
+            "start_seconds": 54.15,
+            "end_seconds": 54.43
+          }
+        ]
+      },
+      {
+        "phrase": "new guy",
+        "word_count": 2,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 42.58,
+            "end_seconds": 43.0
+          },
+          {
+            "start_seconds": 51.95,
+            "end_seconds": 51.95
+          },
+          {
+            "start_seconds": 53.27,
+            "end_seconds": 53.73
+          },
+          {
+            "start_seconds": 62.91,
+            "end_seconds": 62.91
+          }
+        ]
+      },
+      {
+        "phrase": "i don't",
+        "word_count": 2,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 57.07,
+            "end_seconds": 57.55
+          },
+          {
+            "start_seconds": 64.93,
+            "end_seconds": 65.29
+          },
+          {
+            "start_seconds": 126.4,
+            "end_seconds": 126.78
+          },
+          {
+            "start_seconds": 127.6,
+            "end_seconds": 127.72
+          }
+        ]
+      },
+      {
+        "phrase": "what you",
+        "word_count": 2,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 63.57,
+            "end_seconds": 63.89
+          },
+          {
+            "start_seconds": 77.15,
+            "end_seconds": 77.37
+          },
+          {
+            "start_seconds": 78.13,
+            "end_seconds": 78.23
+          },
+          {
+            "start_seconds": 135.92,
+            "end_seconds": 136.14
+          }
+        ]
+      },
+      {
+        "phrase": "you guys",
+        "word_count": 2,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 75.49,
+            "end_seconds": 75.73
+          },
+          {
+            "start_seconds": 82.0,
+            "end_seconds": 82.3
+          },
+          {
+            "start_seconds": 119.38,
+            "end_seconds": 119.38
+          },
+          {
+            "start_seconds": 133.78,
+            "end_seconds": 134.2
+          }
+        ]
+      },
+      {
+        "phrase": "they are",
+        "word_count": 2,
+        "occurrence_count": 4,
+        "occurrences": [
+          {
+            "start_seconds": 83.86,
+            "end_seconds": 84.12
+          },
+          {
+            "start_seconds": 120.84,
+            "end_seconds": 120.92
+          },
+          {
+            "start_seconds": 120.92,
+            "end_seconds": 121.0
+          },
+          {
+            "start_seconds": 123.66,
+            "end_seconds": 124.38
+          }
+        ]
+      },
+      {
+        "phrase": "let me drop it",
+        "word_count": 4,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 5.06,
+            "end_seconds": 5.8
+          },
+          {
+            "start_seconds": 8.76,
+            "end_seconds": 9.2
+          },
+          {
+            "start_seconds": 11.04,
+            "end_seconds": 11.78
+          }
+        ]
+      },
+      {
+        "phrase": "you got your new",
+        "word_count": 4,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 51.29,
+            "end_seconds": 51.95
+          },
+          {
+            "start_seconds": 52.69,
+            "end_seconds": 53.73
+          },
+          {
+            "start_seconds": 53.73,
+            "end_seconds": 54.43
+          }
+        ]
+      },
+      {
+        "phrase": "they are going to",
+        "word_count": 4,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 83.86,
+            "end_seconds": 84.52
+          },
+          {
+            "start_seconds": 120.84,
+            "end_seconds": 120.92
+          },
+          {
+            "start_seconds": 120.92,
+            "end_seconds": 122.66
+          }
+        ]
+      },
+      {
+        "phrase": "see let me",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 4.64,
+            "end_seconds": 5.54
+          },
+          {
+            "start_seconds": 7.86,
+            "end_seconds": 8.16
+          },
+          {
+            "start_seconds": 8.16,
+            "end_seconds": 8.86
+          }
+        ]
+      },
+      {
+        "phrase": "me drop it",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 5.5,
+            "end_seconds": 5.8
+          },
+          {
+            "start_seconds": 8.76,
+            "end_seconds": 9.2
+          },
+          {
+            "start_seconds": 11.32,
+            "end_seconds": 11.78
+          }
+        ]
+      },
+      {
+        "phrase": "these are my",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 6.08,
+            "end_seconds": 6.52
+          },
+          {
+            "start_seconds": 35.94,
+            "end_seconds": 36.56
+          },
+          {
+            "start_seconds": 37.7,
+            "end_seconds": 38.2
+          }
+        ]
+      },
+      {
+        "phrase": "your new guy",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 42.28,
+            "end_seconds": 43.0
+          },
+          {
+            "start_seconds": 51.79,
+            "end_seconds": 51.95
+          },
+          {
+            "start_seconds": 53.03,
+            "end_seconds": 53.73
+          }
+        ]
+      },
+      {
+        "phrase": "guy you know",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 50.13,
+            "end_seconds": 50.63
+          },
+          {
+            "start_seconds": 51.95,
+            "end_seconds": 52.69
+          },
+          {
+            "start_seconds": 62.91,
+            "end_seconds": 62.91
+          }
+        ]
+      },
+      {
+        "phrase": "you got your",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 51.29,
+            "end_seconds": 51.95
+          },
+          {
+            "start_seconds": 52.69,
+            "end_seconds": 53.27
+          },
+          {
+            "start_seconds": 53.73,
+            "end_seconds": 54.43
+          }
+        ]
+      },
+      {
+        "phrase": "got your new",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 51.53,
+            "end_seconds": 51.95
+          },
+          {
+            "start_seconds": 52.77,
+            "end_seconds": 53.73
+          },
+          {
+            "start_seconds": 53.85,
+            "end_seconds": 54.43
+          }
+        ]
+      },
+      {
+        "phrase": "new guy you",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 51.95,
+            "end_seconds": 52.69
+          },
+          {
+            "start_seconds": 53.27,
+            "end_seconds": 53.85
+          },
+          {
+            "start_seconds": 62.91,
+            "end_seconds": 62.91
+          }
+        ]
+      },
+      {
+        "phrase": "i don't get",
+        "word_count": 3,
+        "occurrence_count": 3,
+        "occurrences": [
+          {
+            "start_seconds": 57.07,
+            "end_seconds": 57.75
+          },
+          {
+            "start_seconds": 126.4,
+            "end_seconds": 126.88
+          },
+          {
+            "start_seconds": 127.6,
+            "end_seconds": 127.84
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "segment_index": 0,
+        "start_seconds": 0.0,
+        "end_seconds": 2.44,
+        "text": "I didn't know it's your dad.",
+        "average_word_probability": 0.3129,
+        "low_confidence_word_count": 4,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 1,
+        "start_seconds": 3.6,
+        "end_seconds": 5.06,
+        "text": "You did me drop a galaxy see",
+        "average_word_probability": 0.345,
+        "low_confidence_word_count": 4,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 2,
+        "start_seconds": 5.06,
+        "end_seconds": 6.08,
+        "text": "let me drop it galaxy.",
+        "average_word_probability": 0.4725,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.0639,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 3,
+        "start_seconds": 6.08,
+        "end_seconds": 6.74,
+        "text": "These are my boys.",
+        "average_word_probability": 0.7325,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0639,
+        "quality": "better"
+      },
+      {
+        "segment_index": 4,
+        "start_seconds": 6.74,
+        "end_seconds": 7.32,
+        "text": "I'm on the phone.",
+        "average_word_probability": 0.6459,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0639,
+        "quality": "better"
+      },
+      {
+        "segment_index": 5,
+        "start_seconds": 7.44,
+        "end_seconds": 8.62,
+        "text": "Let me see let me see.",
+        "average_word_probability": 0.7836,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.0639,
+        "quality": "better"
+      },
+      {
+        "segment_index": 6,
+        "start_seconds": 8.76,
+        "end_seconds": 9.2,
+        "text": "Let me drop it.",
+        "average_word_probability": 0.591,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.0639,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 7,
+        "start_seconds": 9.32,
+        "end_seconds": 9.9,
+        "text": "Let me drop a galaxy.",
+        "average_word_probability": 0.6358,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0639,
+        "quality": "better"
+      },
+      {
+        "segment_index": 8,
+        "start_seconds": 10.08,
+        "end_seconds": 10.34,
+        "text": "Wait, wait.",
+        "average_word_probability": 0.5774,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0639,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 9,
+        "start_seconds": 11.04,
+        "end_seconds": 11.96,
+        "text": "Let me drop it, guys.",
+        "average_word_probability": 0.5303,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.0639,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 10,
+        "start_seconds": 12.18,
+        "end_seconds": 12.44,
+        "text": "Let's watch.",
+        "average_word_probability": 0.7041,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.0639,
+        "quality": "better"
+      },
+      {
+        "segment_index": 11,
+        "start_seconds": 12.88,
+        "end_seconds": 14.96,
+        "text": "I'll just try this one.",
+        "average_word_probability": 0.2152,
+        "low_confidence_word_count": 4,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 12,
+        "start_seconds": 15.8,
+        "end_seconds": 16.22,
+        "text": "I'll show you.",
+        "average_word_probability": 0.3139,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 13,
+        "start_seconds": 16.3,
+        "end_seconds": 16.88,
+        "text": "Oh, you do it for my eyes.",
+        "average_word_probability": 0.2739,
+        "low_confidence_word_count": 5,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 14,
+        "start_seconds": 17.12,
+        "end_seconds": 17.22,
+        "text": "Hey.",
+        "average_word_probability": 0.0261,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 15,
+        "start_seconds": 18.72,
+        "end_seconds": 19.08,
+        "text": "Hey.",
+        "average_word_probability": 0.0997,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 16,
+        "start_seconds": 19.28,
+        "end_seconds": 20.14,
+        "text": "Hey, you little guy.",
+        "average_word_probability": 0.3442,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 17,
+        "start_seconds": 32.2,
+        "end_seconds": 34.82,
+        "text": "Oh, I think you're not saying you got it.",
+        "average_word_probability": 0.4943,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.0639,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 18,
+        "start_seconds": 34.82,
+        "end_seconds": 35.08,
+        "text": "Yeah.",
+        "average_word_probability": 0.2003,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0639,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 19,
+        "start_seconds": 35.38,
+        "end_seconds": 35.66,
+        "text": "For short.",
+        "average_word_probability": 0.3568,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0639,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 20,
+        "start_seconds": 35.94,
+        "end_seconds": 36.9,
+        "text": "These are my boys.",
+        "average_word_probability": 0.9293,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.0639,
+        "quality": "better"
+      },
+      {
+        "segment_index": 21,
+        "start_seconds": 36.9,
+        "end_seconds": 37.7,
+        "text": "You go shut up.",
+        "average_word_probability": 0.347,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.1393,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 22,
+        "start_seconds": 37.7,
+        "end_seconds": 39.3,
+        "text": "These are my guys.",
+        "average_word_probability": 0.8951,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.1393,
+        "quality": "better"
+      },
+      {
+        "segment_index": 23,
+        "start_seconds": 39.72,
+        "end_seconds": 40.66,
+        "text": "I knew they saw this.",
+        "average_word_probability": 0.4852,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 24,
+        "start_seconds": 41.04,
+        "end_seconds": 43.0,
+        "text": "So all your guys don't get your new guy.",
+        "average_word_probability": 0.5839,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 25,
+        "start_seconds": 44.43,
+        "end_seconds": 45.61,
+        "text": "No, no, no!",
+        "average_word_probability": 0.4338,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 26,
+        "start_seconds": 46.13,
+        "end_seconds": 46.81,
+        "text": "No, you don't got it.",
+        "average_word_probability": 0.1838,
+        "low_confidence_word_count": 4,
+        "no_speech_probability": 0.1393,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 27,
+        "start_seconds": 46.97,
+        "end_seconds": 48.77,
+        "text": "They drop the last many, drop the last four.",
+        "average_word_probability": 0.4926,
+        "low_confidence_word_count": 4,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 28,
+        "start_seconds": 49.03,
+        "end_seconds": 50.97,
+        "text": "You tell me, if you know I know guy, you know you guy.",
+        "average_word_probability": 0.548,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 29,
+        "start_seconds": 51.05,
+        "end_seconds": 53.73,
+        "text": "You said you got your new guy, you know you got your new guy.",
+        "average_word_probability": 0.5046,
+        "low_confidence_word_count": 5,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 30,
+        "start_seconds": 53.73,
+        "end_seconds": 56.63,
+        "text": "You got your new man for no guy, but there were no guys getting on all.",
+        "average_word_probability": 0.4761,
+        "low_confidence_word_count": 6,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 31,
+        "start_seconds": 57.07,
+        "end_seconds": 57.89,
+        "text": "I don't get it.",
+        "average_word_probability": 0.716,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.1393,
+        "quality": "better"
+      },
+      {
+        "segment_index": 32,
+        "start_seconds": 58.01,
+        "end_seconds": 59.35,
+        "text": "You're messing with everything, there's no guys.",
+        "average_word_probability": 0.5688,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 33,
+        "start_seconds": 59.65,
+        "end_seconds": 61.61,
+        "text": "You don't know what was new.",
+        "average_word_probability": 0.3561,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 34,
+        "start_seconds": 61.79,
+        "end_seconds": 62.37,
+        "text": "Get these guys off.",
+        "average_word_probability": 0.1877,
+        "low_confidence_word_count": 4,
+        "no_speech_probability": 0.1393,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 35,
+        "start_seconds": 62.53,
+        "end_seconds": 62.91,
+        "text": "What was new guy.",
+        "average_word_probability": 0.1951,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.1393,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 36,
+        "start_seconds": 62.91,
+        "end_seconds": 63.89,
+        "text": "You know I know what you.",
+        "average_word_probability": 0.4806,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.1393,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 37,
+        "start_seconds": 64.15,
+        "end_seconds": 64.25,
+        "text": "Yeah.",
+        "average_word_probability": 0.1792,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.1393,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 38,
+        "start_seconds": 64.55,
+        "end_seconds": 64.93,
+        "text": "Yeah.",
+        "average_word_probability": 0.071,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.1393,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 39,
+        "start_seconds": 64.93,
+        "end_seconds": 65.71,
+        "text": "I don't want to.",
+        "average_word_probability": 0.2455,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 40,
+        "start_seconds": 66.11,
+        "end_seconds": 66.47,
+        "text": "Yeah!",
+        "average_word_probability": 0.0675,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 41,
+        "start_seconds": 67.13,
+        "end_seconds": 67.87,
+        "text": "You don't want to.",
+        "average_word_probability": 0.5734,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 42,
+        "start_seconds": 67.87,
+        "end_seconds": 68.49,
+        "text": "I'm going to.",
+        "average_word_probability": 0.3291,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 43,
+        "start_seconds": 68.59,
+        "end_seconds": 69.89,
+        "text": "You should drop it.",
+        "average_word_probability": 0.3327,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 44,
+        "start_seconds": 70.25,
+        "end_seconds": 70.39,
+        "text": "I'll drop it.",
+        "average_word_probability": 0.5359,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 45,
+        "start_seconds": 70.65,
+        "end_seconds": 70.93,
+        "text": "That's it.",
+        "average_word_probability": 0.3738,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 46,
+        "start_seconds": 70.99,
+        "end_seconds": 71.33,
+        "text": "Thank you.",
+        "average_word_probability": 0.8202,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.3285,
+        "quality": "better"
+      },
+      {
+        "segment_index": 47,
+        "start_seconds": 74.39,
+        "end_seconds": 74.75,
+        "text": "Okay.",
+        "average_word_probability": 0.6221,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.3285,
+        "quality": "better"
+      },
+      {
+        "segment_index": 48,
+        "start_seconds": 75.49,
+        "end_seconds": 76.37,
+        "text": "You guys see?",
+        "average_word_probability": 0.4922,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 49,
+        "start_seconds": 76.55,
+        "end_seconds": 76.63,
+        "text": "What?",
+        "average_word_probability": 0.0843,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 50,
+        "start_seconds": 76.85,
+        "end_seconds": 77.03,
+        "text": "Leave me.",
+        "average_word_probability": 0.3931,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 51,
+        "start_seconds": 77.03,
+        "end_seconds": 77.49,
+        "text": "You know what you are.",
+        "average_word_probability": 0.6914,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "better"
+      },
+      {
+        "segment_index": 52,
+        "start_seconds": 77.69,
+        "end_seconds": 78.35,
+        "text": "Let me show you what you are.",
+        "average_word_probability": 0.8285,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.3285,
+        "quality": "better"
+      },
+      {
+        "segment_index": 53,
+        "start_seconds": 78.69,
+        "end_seconds": 78.89,
+        "text": "What's up?",
+        "average_word_probability": 0.4717,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 54,
+        "start_seconds": 80.74,
+        "end_seconds": 81.1,
+        "text": "Jesus.",
+        "average_word_probability": 0.009,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 55,
+        "start_seconds": 82.0,
+        "end_seconds": 83.0,
+        "text": "You guys need to do something.",
+        "average_word_probability": 0.6087,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "better"
+      },
+      {
+        "segment_index": 56,
+        "start_seconds": 83.5,
+        "end_seconds": 84.58,
+        "text": "Or they are going to go.",
+        "average_word_probability": 0.4487,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 57,
+        "start_seconds": 84.72,
+        "end_seconds": 85.4,
+        "text": "I need to do something.",
+        "average_word_probability": 0.3187,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 58,
+        "start_seconds": 85.66,
+        "end_seconds": 86.36,
+        "text": "I need no needed.",
+        "average_word_probability": 0.3574,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 59,
+        "start_seconds": 86.52,
+        "end_seconds": 86.86,
+        "text": "So watch.",
+        "average_word_probability": 0.474,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 60,
+        "start_seconds": 86.96,
+        "end_seconds": 87.1,
+        "text": "Watch.",
+        "average_word_probability": 0.1734,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 61,
+        "start_seconds": 88.46,
+        "end_seconds": 88.82,
+        "text": "Catch.",
+        "average_word_probability": 0.0311,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 62,
+        "start_seconds": 90.16,
+        "end_seconds": 90.38,
+        "text": "Watch.",
+        "average_word_probability": 0.2848,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 63,
+        "start_seconds": 90.52,
+        "end_seconds": 90.96,
+        "text": "Everybody watch.",
+        "average_word_probability": 0.4164,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 64,
+        "start_seconds": 91.12,
+        "end_seconds": 91.3,
+        "text": "Watch.",
+        "average_word_probability": 0.7531,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.3285,
+        "quality": "better"
+      },
+      {
+        "segment_index": 65,
+        "start_seconds": 91.46,
+        "end_seconds": 91.58,
+        "text": "Wait.",
+        "average_word_probability": 0.0221,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.3285,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 66,
+        "start_seconds": 92.22,
+        "end_seconds": 92.58,
+        "text": "Go.",
+        "average_word_probability": 0.4455,
+        "low_confidence_word_count": 0,
+        "no_speech_probability": 0.3285,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 67,
+        "start_seconds": 117.74,
+        "end_seconds": 118.1,
+        "text": "Look.",
+        "average_word_probability": 0.0014,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0131,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 68,
+        "start_seconds": 119.38,
+        "end_seconds": 120.84,
+        "text": "You guys are going to go.",
+        "average_word_probability": 0.1729,
+        "low_confidence_word_count": 5,
+        "no_speech_probability": 0.0131,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 69,
+        "start_seconds": 120.84,
+        "end_seconds": 120.92,
+        "text": "They are going to.",
+        "average_word_probability": 0.4112,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.0131,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 70,
+        "start_seconds": 120.92,
+        "end_seconds": 122.66,
+        "text": "They are going to.",
+        "average_word_probability": 0.612,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0131,
+        "quality": "better"
+      },
+      {
+        "segment_index": 71,
+        "start_seconds": 123.66,
+        "end_seconds": 124.46,
+        "text": "They are going.",
+        "average_word_probability": 0.6711,
+        "low_confidence_word_count": 1,
+        "no_speech_probability": 0.0131,
+        "quality": "better"
+      },
+      {
+        "segment_index": 72,
+        "start_seconds": 126.3,
+        "end_seconds": 126.4,
+        "text": "Gotta pull it out.",
+        "average_word_probability": 0.1081,
+        "low_confidence_word_count": 4,
+        "no_speech_probability": 0.0131,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 73,
+        "start_seconds": 126.4,
+        "end_seconds": 127.98,
+        "text": "I don't get any money. I don't get anything.",
+        "average_word_probability": 0.613,
+        "low_confidence_word_count": 2,
+        "no_speech_probability": 0.2174,
+        "quality": "better"
+      },
+      {
+        "segment_index": 74,
+        "start_seconds": 127.98,
+        "end_seconds": 129.54,
+        "text": "You're not going to get anything because you're dubbing them.",
+        "average_word_probability": 0.3421,
+        "low_confidence_word_count": 6,
+        "no_speech_probability": 0.2174,
+        "quality": "poor"
+      },
+      {
+        "segment_index": 75,
+        "start_seconds": 130.28,
+        "end_seconds": 132.24,
+        "text": "Now I'm gonna see that music a lot to me like genuinely.",
+        "average_word_probability": 0.4902,
+        "low_confidence_word_count": 4,
+        "no_speech_probability": 0.2174,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 76,
+        "start_seconds": 133.78,
+        "end_seconds": 135.28,
+        "text": "You guys can't remember the 40k.",
+        "average_word_probability": 0.4482,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.2174,
+        "quality": "questionable"
+      },
+      {
+        "segment_index": 77,
+        "start_seconds": 135.7,
+        "end_seconds": 136.18,
+        "text": "What? What you want?",
+        "average_word_probability": 0.2051,
+        "low_confidence_word_count": 3,
+        "no_speech_probability": 0.2174,
+        "quality": "poor"
+      }
+    ],
+    "warnings": [
+      "Transcript contains substantial uncertainty. Do not use it as verified captions without review.",
+      "Repeated phrases detected. They may be genuine repetition or recognition artifacts; review the corresponding audio."
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+    "engine": "Video Intelligence Engine",
+    "version": "1.0.0",
+    "source": "C:\\Users\\USER\\Desktop\\AI video editor\\engine\\samples\\test_vid2.mp4",
+    "metadata": {
+        "filename": "test_vid2.mp4",
+        "file_size_mb": 35.94,
+        "width": 1080,
+        "height": 1920,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "frame_count": 4086,
+        "duration_seconds": 136.2
+    },
+    "scene_analysis": {
+        "total_scenes": 2,
+        "average_scene_duration_seconds": 68.1,
+        "scenes": [
+            {
+                "scene_number": 1,
+                "start_seconds": 0.0,
+                "end_seconds": 86.767,
+                "start_timestamp": "00:00:00.000",
+                "end_timestamp": "00:01:26.767",
+                "duration_seconds": 86.767,
+                "representative_frame": "scene_frames\\scene_001.jpg",
+                "detection_method": "content_detection"
+            },
+            {
+                "scene_number": 2,
+                "start_seconds": 86.767,
+                "end_seconds": 136.2,
+                "start_timestamp": "00:01:26.767",
+                "end_timestamp": "00:02:16.200",
+                "duration_seconds": 49.433,
+                "representative_frame": "scene_frames\\scene_002.jpg",
+                "detection_method": "content_detection"
+            }
+        ]
+    }
+}

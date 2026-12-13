@@ -1,0 +1,31 @@
+{
+    "engine": "Video Intelligence Engine",
+    "version": "1.0.0",
+    "source": "C:\\Users\\USER\\Desktop\\AI video editor\\engine\\samples\\test_vid1.mp4",
+    "metadata": {
+        "filename": "test_vid1.mp4",
+        "file_size_mb": 5.26,
+        "width": 720,
+        "height": 1280,
+        "resolution": "720x1280",
+        "fps": 24.0,
+        "frame_count": 240,
+        "duration_seconds": 10.0
+    },
+    "scene_analysis": {
+        "total_scenes": 1,
+        "average_scene_duration_seconds": 10.0,
+        "scenes": [
+            {
+                "scene_number": 1,
+                "start_seconds": 0.0,
+                "end_seconds": 10.0,
+                "start_timestamp": "00:00:00.000",
+                "end_timestamp": "00:00:10.000",
+                "duration_seconds": 10.0,
+                "representative_frame": "scene_frames\\scene_001.jpg",
+                "detection_method": "single_scene_fallback"
+            }
+        ]
+    }
+}
